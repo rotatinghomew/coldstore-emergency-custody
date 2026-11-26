@@ -1,0 +1,184 @@
+{
+  "offers": [
+    {
+      "id": "O1",
+      "site": "north",
+      "zone": "A",
+      "start": "2026-11-27T06:30:00+08:00",
+      "end": "2026-11-27T11:30:00+08:00",
+      "places": 2,
+      "occupied": 0,
+      "min_c": 1,
+      "max_c": 5,
+      "incompatible": [
+        [
+          "open",
+          "sealed"
+        ]
+      ]
+    },
+    {
+      "id": "O2",
+      "site": "west",
+      "zone": "Z",
+      "start": "2026-11-27T07:20:00+08:00",
+      "end": "2026-11-27T12:00:00+08:00",
+      "places": 1,
+      "occupied": 0,
+      "min_c": 1,
+      "max_c": 4,
+      "incompatible": []
+    }
+  ],
+  "lots": [
+    {
+      "pallet_id": "R8",
+      "owner": "orchard-1",
+      "origin": "east",
+      "group": "sealed",
+      "registration": "2026-11-27T05:00:00+08:00",
+      "deadline": "2026-11-27T08:00:00+08:00",
+      "min_c": 1,
+      "max_c": 5
+    },
+    {
+      "pallet_id": "R9",
+      "owner": "orchard-2",
+      "origin": "east",
+      "group": "sealed",
+      "registration": "2026-11-27T05:02:00+08:00",
+      "deadline": "2026-11-27T08:15:00+08:00",
+      "min_c": 1,
+      "max_c": 4
+    },
+    {
+      "pallet_id": "R10",
+      "owner": "orchard-2",
+      "origin": "east",
+      "group": "open",
+      "registration": "2026-11-27T05:15:00+08:00",
+      "deadline": "2026-11-27T07:45:00+08:00",
+      "min_c": 1,
+      "max_c": 5
+    }
+  ],
+  "permissions": [
+    {
+      "id": "M4",
+      "pallet_id": "R8",
+      "allow_move": [
+        "north",
+        "west"
+      ],
+      "emergency_keep": [
+        "north"
+      ],
+      "release_to": [
+        "own-truck-7"
+      ]
+    },
+    {
+      "id": "M5",
+      "pallet_id": "R9",
+      "allow_move": [
+        "north"
+      ],
+      "emergency_keep": [
+        "north"
+      ],
+      "release_to": [
+        "own-truck-9"
+      ]
+    },
+    {
+      "revoke": "M5",
+      "scope": "allow_move",
+      "at": "2026-11-27T07:25:00+08:00"
+    }
+  ],
+  "loading": [
+    {
+      "trip": "H2",
+      "planned": [
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "actually_loaded": [
+        "R8",
+        "R9"
+      ],
+      "start": "2026-11-27T07:12:00+08:00",
+      "arrival": "2026-11-27T07:45:00+08:00"
+    }
+  ],
+  "temperature": [
+    {
+      "trip": "H2",
+      "instrument": "TT6",
+      "seq": 1,
+      "start": "2026-11-27T07:12:00+08:00",
+      "end": "2026-11-27T07:19:00+08:00",
+      "min_c": 2,
+      "max_c": 3
+    },
+    {
+      "trip": "H2",
+      "instrument": "TT6",
+      "seq": 3,
+      "start": "2026-11-27T07:24:00+08:00",
+      "end": "2026-11-27T07:45:00+08:00",
+      "min_c": 2,
+      "max_c": 4
+    },
+    {
+      "trip": "H2",
+      "instrument": "TT6",
+      "seq": 2,
+      "start": "2026-11-27T07:19:00+08:00",
+      "end": "2026-11-27T07:24:00+08:00",
+      "min_c": 3,
+      "max_c": 4.6,
+      "reported_at": "2026-11-27T08:00:00+08:00"
+    }
+  ],
+  "routes": [
+    {
+      "from": "east",
+      "to": "north",
+      "truck": "HA",
+      "arrival": "2026-11-27T07:35:00+08:00",
+      "places": 3
+    },
+    {
+      "from": "east",
+      "to": "west",
+      "truck": "HB",
+      "arrival": "2026-11-27T07:50:00+08:00",
+      "places": 1
+    }
+  ],
+  "commitments": [
+    {
+      "pallet_id": "R8",
+      "trip": "H2",
+      "site": "north",
+      "site_confirmed": true,
+      "carrier_confirmed": true
+    },
+    {
+      "pallet_id": "R9",
+      "trip": "H2",
+      "site": "north",
+      "site_confirmed": true,
+      "carrier_confirmed": true
+    },
+    {
+      "pallet_id": "R10",
+      "trip": "H2",
+      "site": "west",
+      "site_confirmed": false,
+      "carrier_confirmed": false
+    }
+  ]
+}
